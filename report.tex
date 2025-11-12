@@ -1,0 +1,188 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+% The preceding line is only needed to identify funding in the first footnote. If that is unneeded, please comment it out.
+%Template version as of 6/27/2024
+
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{algorithmic}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
+    T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
+\begin{document}
+
+\title{Project Title}
+
+\author{\IEEEauthorblockN{Sheldon Cooper, Leonard Hofstadter, and Howard Wolowitz}
+\IEEEauthorblockA{\textbf{Group X -- DAT610 Course Project} \\
+\textit{Department of Electrical Engineering and Computer Science, University of Stavanger}\\
+Stavanger, Norway\\
+\{sheldon.cooper,leonard.hofstadter,howard.wolowitz\}@stud.uis.no}
+}
+
+\maketitle
+
+\thispagestyle{plain}
+\pagestyle{plain}
+
+\begin{abstract}
+This document is the \LaTeX template for the DAT610 project report and it is based on the IEEE conference template.
+Rename this file by inserting your group number.
+
+The abstract is a short summary of the report, where the introduction with motivations and design is more extensively introduced than the evaluations and results.
+\end{abstract}
+
+
+
+\section{Introduction} \label{sec:intro}
+
+In the introduction, you can present first 5G, then you provide an overview on the selections (5G technology, simulator/emulator, performance metrics, and environments changes) and your motivation form these selections.
+Finally, you can introduce the possible challenges you may have in the project.
+
+In this section, you insert all the information you gathered for the \emph{initial and detailed plan} (see the milestone roadmap).
+
+You can find more details and instructions about style and formatting in the two pdf files in the IEEE-conference-template folder, which contains the original template.
+
+In other sections, you can refer to this section as Section~\ref{sec:intro}. You can do similarly with the other sections, check the related labels.
+
+To cite a reference, you can instead do like this~\cite{example_tag}.
+The reference in BibTex format should be added in the "references.bib" file.
+More informations about referencing can be found in the IEEEtran\_bst\_HOWTO.pdf file in the IEEE-references folder.
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Background} \label{sec:background}
+
+In this section, you can present the 5G technology with all the details you need for a read to understand the following sections.
+If you lack space, you can delate this section and add this content in Section~\ref{sec:intro}.
+
+Define abbreviations and acronyms the first time they are used in the text, even after they have been defined in the abstract. 
+
+You might need to insert equations.
+Number equations consecutively. To make your 
+equations more compact, you may use the solidus (~/~), the exp function, or 
+appropriate exponents. Italicize Roman symbols for quantities and variables, 
+but not Greek symbols. Use a long dash rather than a hyphen for a minus 
+sign. Punctuate equations with commas or periods when they are part of a 
+sentence, as in:
+\begin{equation}
+a+b=\gamma\label{eq}
+\end{equation}
+
+Be sure that the 
+symbols in your equation have been defined before or immediately following 
+the equation. Use ``\eqref{eq}'', not ``Eq.~\eqref{eq}'' or ``equation \eqref{eq}'', except at 
+the beginning of a sentence: ``Equation \eqref{eq} is . . .''
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Related Works} \label{sec:related-works} 
+
+In this section, you can present the works that you found in the \emph{literature review} and are evaluating the same 5G technologies.
+Highlight similarities and differences with your work.
+
+If you lack space or the section is too small, you can delate this section and add this content in Section~\ref{sec:intro}.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Design and Evaluations} \label{sec:design} 
+
+This section can be cased on the  \emph{description of the evaluation} delivered after the \emph{design and implementation} activities.
+This is a critical part get help by the student assistant during the related activity.
+
+\subsection{Simulation Scenario}
+
+Describe the setup of the simulation and motivate your choices.
+It really depends on what you have selected and includes whatever in the environment cannot be changed.
+The motivations should be related to make the scenario realistic and relevant to the evaluated 5G technologies.
+
+Remember the unit of measures across the whole report.
+
+You might need tables.
+Place tables at the top and bottom of columns. Avoid placing them in the middle of columns.
+Large tables may span across both columns. Table heads should appear above the tables. 
+Insert tables after they are cited in the text. Table~\ref{tab:example} is an example.
+
+\begin{table}[htbp]
+\caption{Parameter Settings}
+\begin{center}
+\begin{tabular}{ccc}
+\toprule
+\textbf{Symbol}& \textbf{Value}& \textbf{Name/Description}\\
+\midrule
+$\pi$& $3.14159265$ & Pi\\
+$c$& $300 \times 10^3 km/s$ & Speed of light\\
+\bottomrule
+\end{tabular}
+\label{tab:example}
+\end{center}
+\end{table}
+
+\subsection{Evaluation Settings}
+
+Describe the actual evaluations.
+Which are the parameter that are changing in your simulation? Which performance metrics will be evaluated during these changes?
+
+You can organize the evaluations in subsubsections.
+
+\subsubsection{Evaluation 1}
+
+\subsubsection{Evaluation 2}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Results} \label{sec:results} 
+
+Insert the results you obtained in the evaluations.
+Comment the results and suggest a motivation of the obtained results.
+
+You will need figures.
+As for the tables, place figures at the top and bottom of columns. Avoid placing them in the middle of columns. 
+Large figures may span across both columns. Figure captions should be below the figures.
+Insert figures after they are cited in the text. Use the abbreviation ``Fig.~\ref{fig:example}'', even at the beginning of a sentence.
+
+
+\begin{figure}[htbp]
+\centerline{\includegraphics{./Figures/fig1.png}}
+\caption{Example of a figure caption.}
+\label{fig:example}
+\end{figure}
+
+\subsection{Results of Evaluation 1}
+
+\subsection{Results of Evaluation 2}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%55
+
+\section{Conclusions} \label{sec:conclusions} 
+
+The conclusions are a short summary of the report, where the activities and evaluations that have been performed are extensively presented. The results and outcomes are highlighted.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%REFERENCES
+\bibliographystyle{./IEEEtran}
+\bibliography{./references.bib}
+
+\newpage
+
+\appendix
+
+Write here the \emph{code}. You can organize it in subsections. 
+
+ \subsection{Appendix} \label{Appendix}
+
+ \subsubsection{First Subsection in Appendix} \label{FirstSubsectionAppendix}
+
+  \subsection{Second Appendix} \label{SecondAppendix}
+
+  \subsection{Third Appendix} \label{ThirdAppendix}
+
+
+\end{document}
